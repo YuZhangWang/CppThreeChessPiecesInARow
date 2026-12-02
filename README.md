@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/41ThreeChessPiecesInARow` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppThreeChessPiecesInARow`](https://github.com/YuZhangWang/CppThreeChessPiecesInARow) |
-| 配套博客 | [Three Chess Pieces In ARow](https://yuzhang.wang/project-cpp-three-chess-pieces-in-arow/) |
+| 配套博客 | [Three Chess Pieces In ARow](https://yuzhang.wang/247-cpp-three-chess-pieces-in-arow/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ public:
 
 ## 相关文章
 
-- 博客文章：[Three Chess Pieces In ARow](https://yuzhang.wang/project-cpp-three-chess-pieces-in-arow/)
+- 博客文章：[Three Chess Pieces In ARow](https://yuzhang.wang/247-cpp-three-chess-pieces-in-arow/)
 - GitHub 仓库：[CppThreeChessPiecesInARow](https://github.com/YuZhangWang/CppThreeChessPiecesInARow)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
